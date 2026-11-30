@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<krpano>
+  <view hlookat="0" vlookat="0" fov="90" />
+  <image>
+    <sphere url="2.jpg" />
+  </image>
+</krpano>
