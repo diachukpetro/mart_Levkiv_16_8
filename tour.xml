@@ -3,7 +3,7 @@
   <scene name="pano1" title="Panorama 1" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://lh3.googleusercontent.com/d/1VxXtZbvy_cS7dzHge5Z73dooIVcwSnzY" />
+      <sphere url="https://lh3.googleusercontent.com/d/1VxXtZbvy_cS7dzHge5Z73dooIVcwSnzY=s0"/>
     </image>
   </scene>
   <scene name="pano2" title="Panorama 2" heading="0" full360="true" planar="false" multires="false">
