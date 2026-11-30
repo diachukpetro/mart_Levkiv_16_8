@@ -9,7 +9,7 @@
   <scene name="pano2" title="Panorama 2" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/2.jpg" />
+      <sphere url="https://lh3.googleusercontent.com/d/190t43DeUT-z1gLJjd24uATUnskDoMMzV" />
     </image>
   </scene>
   <scene name="pano3" title="Panorama 3" heading="0" full360="true" planar="false" multires="false">
