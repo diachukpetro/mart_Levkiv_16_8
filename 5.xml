@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<krpano version="1.20.9" onstart="showlog(true); trace('LEVKIV diagnostic: scenes=', get(scene.count));">
+  <events name="levkiv_diagnostics" keep="true" onnewscene="trace('LEVKIV scene=', get(xml.scene), ' count=', get(scene.count));" onloadcomplete="trace('LEVKIV image loaded: ', get(xml.scene), ' URL=', get(image.sphere.url));" onloaderror="trace('LEVKIV image error: ', get(lasterror)); showlog(true);" />
+  <scene name="pano_0" title="Panorama 1">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/1.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_1" title="Panorama 1">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/1.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_2" title="Panorama 2">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/2.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_3" title="Panorama 3">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/3.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_4" title="Panorama 4">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/4.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_5" title="Panorama 5" autoload="true">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/5.jpg" />
+    </image>
+  </scene>
+</krpano>
