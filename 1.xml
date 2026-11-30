@@ -1,7 +1,40 @@
 <?xml version='1.0' encoding='utf-8'?>
-<krpano>
-  <view hlookat="0" vlookat="0" fov="90" />
-  <image>
-    <sphere url="1.jpg" />
-  </image>
+<krpano version="1.20.9">
+  <!-- Index 0 is a fallback; indices 1 through 5 match Sylvotheque panorama IDs. -->
+  <scene name="pano_0" title="Panorama 1">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="1.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_1" title="Panorama 1" autoload="true">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="1.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_2" title="Panorama 2">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="2.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_3" title="Panorama 3">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="3.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_4" title="Panorama 4">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="4.jpg" />
+    </image>
+  </scene>
+  <scene name="pano_5" title="Panorama 5">
+    <view hlookat="0" vlookat="0" fov="90" />
+    <image>
+      <sphere url="5.jpg" />
+    </image>
+  </scene>
 </krpano>
