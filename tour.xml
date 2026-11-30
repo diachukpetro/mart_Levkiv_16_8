@@ -1,31 +1,31 @@
-<?xml version='1.0' encoding='utf-8'?>
-<krpano version="1.20.9" logkey="true">
-  <scene name="pano1" title="Panorama 1" autoload="true">
-    <view hlookat="0" vlookat="0" fov="90" />
+<?xml version='1.0' encoding='UTF-8'?>
+<krpano version="1.20.9" onstart="loadscene(pano1, null, MERGE);">
+  <scene name="pano1" title="Panorama 1" heading="0" full360="true" planar="false" multires="false">
+    <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/1.jpg" />
     </image>
   </scene>
-  <scene name="pano2" title="Panorama 2">
-    <view hlookat="0" vlookat="0" fov="90" />
+  <scene name="pano2" title="Panorama 2" heading="0" full360="true" planar="false" multires="false">
+    <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/2.jpg" />
     </image>
   </scene>
-  <scene name="pano3" title="Panorama 3">
-    <view hlookat="0" vlookat="0" fov="90" />
+  <scene name="pano3" title="Panorama 3" heading="0" full360="true" planar="false" multires="false">
+    <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/3.jpg" />
     </image>
   </scene>
-  <scene name="pano4" title="Panorama 4">
-    <view hlookat="0" vlookat="0" fov="90" />
+  <scene name="pano4" title="Panorama 4" heading="0" full360="true" planar="false" multires="false">
+    <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/4.jpg" />
     </image>
   </scene>
-  <scene name="pano5" title="Panorama 5">
-    <view hlookat="0" vlookat="0" fov="90" />
+  <scene name="pano5" title="Panorama 5" heading="0" full360="true" planar="false" multires="false">
+    <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/5.jpg" />
     </image>
