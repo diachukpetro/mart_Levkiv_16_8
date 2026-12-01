@@ -3,31 +3,31 @@
   <scene name="pano1" title="Panorama 1" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://lh3.googleusercontent.com/d/1VxXtZbvy_cS7dzHge5Z73dooIVcwSnzY=s0"/>
+       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/1.jpg" />
     </image>
   </scene>
   <scene name="pano2" title="Panorama 2" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://lh3.googleusercontent.com/d/190t43DeUT-z1gLJjd24uATUnskDoMMzV=s0" />
+       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/2.jpg" />
     </image>
   </scene>
   <scene name="pano3" title="Panorama 3" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://lh3.googleusercontent.com/d/1gv7VitZQayHi9VSkIbu8Wx698TXWNt0T=s0" />
+       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/3.jpg" />
     </image>
   </scene>
   <scene name="pano4" title="Panorama 4" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://lh3.googleusercontent.com/d/1Pt38XqX_NXmJkV4vaKnqq4RnYSzvDr4G=s0" />
+       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/4.jpg" />
     </image>
   </scene>
   <scene name="pano5" title="Panorama 5" heading="0" full360="true" planar="false" multires="false">
     <view hlookat="0" vlookat="0" fov="90" fovtype="VFOV" />
     <image>
-      <sphere url="https://lh3.googleusercontent.com/d/1I5GtIB9AmbjT12bDGVOzVDweOIL5h7s6=s0" />
+       <sphere url="https://diachukpetro.github.io/mart_Levkiv_16_8/5.jpg" />
     </image>
   </scene>
 </krpano>
